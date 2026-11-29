@@ -27,6 +27,9 @@ Technologies Used
 
 Faseeh (فصيح) is a website that shows how difficult an Arabic text is to read and simplifies it to an easier level.
 
+## Getting Started
+The website source code is in `Faseeh_website.zip`. Unzip it first, then follow the setup steps in `website/README.md`.
+
 **Release 1 includes:**
 - Create an account, log in, log out and reset a forgotten password (Firebase)
 - My Account: change email and delete the account
