@@ -1,0 +1,13 @@
+rules_version = '2';
+
+// Faseeh: Cloud Firestore is accessed only by the PHP backend through the
+// Firebase Admin SDK / service account, which is not
+// subject to these rules. Browsers get no direct access to any document, so
+// one user can never read or change another user's data from the client.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

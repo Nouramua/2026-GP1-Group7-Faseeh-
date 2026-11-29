@@ -1,0 +1,111 @@
+/*
+ * Faseeh design tokens.
+ * The brand orange (#EB640A) is sampled from the original logo. Darker "ink"
+ * variants of the same hue are used wherever orange carries text so that
+ * WCAG AA contrast is met (ratios noted against --bg).
+ */
+:root {
+  /* Brand */
+  --brand: #eb640a; /* logo orange · 3.1:1 — graphics, rings, meters, focus */
+  --brand-ink: #b34700; /* orange text & links · 5.2:1 */
+  --brand-strong: #c24e00; /* primary button fill · white text 4.8:1 */
+  --brand-strong-hover: #a8440a;
+  --brand-tint: #fbe6d4; /* soft peach surface */
+  --brand-tint-2: #fdf1e6;
+  --brand-line: #f3c39c; /* pale orange strokes / outlines */
+
+  /* Neutrals (warm; no pure black anywhere) */
+  --bg: #fbf8f4; /* ivory */
+  --bg-2: #f5efe7; /* cream */
+  --surface: #fffdfa;
+  --sand: #efe5d8;
+  --border: #e6dacb;
+  --border-strong: #d6c6b3;
+  --cocoa: #4a3a31; /* headings · 10.2:1 */
+  --mocha: #59483f; /* strong text · 8.2:1 */
+  --text: #6e5f56; /* body · 5.8:1 */
+  --muted: #77685f; /* secondary · 5.1:1 */
+  --faint: #a39488; /* placeholders/decoration only */
+
+  /* Accents & status */
+  --sage: #8a9a7b;
+  --sage-tint: #eef1e8;
+  --success: #3f6b4e;
+  --success-tint: #e9f1ea;
+  --danger: #b42318;
+  --danger-tint: #fbeae7;
+  --warn-tint: #fdf3dc;
+  --warn-ink: #8a5a00;
+
+  /* Ordered readability ramp — ink density rises with difficulty */
+  --lvl-1: #f7d2b3;
+  --lvl-2: #f2a469;
+  --lvl-3: #eb640a;
+  --lvl-4: #9c3f06;
+
+  /* Typography */
+  --font-display: "Marhey", "Readex Pro Variable", system-ui, sans-serif;
+  --font-ui: "Readex Pro Variable", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-read: "Noto Naskh Arabic Variable", "Noto Naskh Arabic", "Traditional Arabic", serif;
+
+  /* Type scale (1.2 minor third on 16px, display steps larger) */
+  --fs-xs: 0.8125rem; /* 13 */
+  --fs-sm: 0.9375rem; /* 15 */
+  --fs-md: 1rem; /* 16 */
+  --fs-lg: 1.1875rem; /* 19 */
+  --fs-xl: 1.4375rem; /* 23 */
+  --fs-2xl: 1.75rem; /* 28 */
+  --fs-3xl: 2.25rem; /* 36 */
+  --fs-4xl: clamp(2.5rem, 2rem + 2.2vw, 3.75rem); /* 40–60 */
+  --fs-read: 1.25rem; /* reading passages, 20px */
+  --lh-tight: 1.35;
+  --lh-ui: 1.65;
+  --lh-read: 2.05; /* Naskh needs room for ascenders, dots and harakat */
+
+  /* Spacing (4px base) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* Layout */
+  --container: 1180px;
+  --measure: 68ch;
+  --header-h: 72px;
+
+  /* Radii — soft, like the logo's rounded terminals */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 36px;
+  --r-pill: 999px;
+
+  /* Elevation (warm shadows) */
+  --sh-1: 0 1px 2px rgb(74 58 49 / 0.06), 0 1px 1px rgb(74 58 49 / 0.04);
+  --sh-2: 0 6px 18px -8px rgb(74 58 49 / 0.18), 0 2px 6px rgb(74 58 49 / 0.05);
+  --sh-3: 0 24px 48px -24px rgb(90 50 20 / 0.28), 0 8px 16px -8px rgb(74 58 49 / 0.10);
+  --ring: 0 0 0 3px var(--bg), 0 0 0 5px var(--brand);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-pen: cubic-bezier(0.45, 0.05, 0.4, 1);
+  --t-micro: 120ms;
+  --t-short: 220ms;
+  --t-med: 420ms;
+  --t-long: 800ms;
+
+  /* Layers */
+  --z-base: 1;
+  --z-header: 20;
+  --z-assistant: 40;
+  --z-dialog: 100;
+  --z-toast: 120;
+}

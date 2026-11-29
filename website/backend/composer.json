@@ -1,0 +1,36 @@
+{
+  "name": "faseeh/backend",
+  "description": "Faseeh PHP backend (application layer): handles requests from the presentation layer and verifies the user's Firebase session.",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.2",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "kreait/firebase-php": "^7.24",
+    "guzzlehttp/guzzle": "^7.9"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "Faseeh\\": "src/"
+    },
+    "files": [
+      "src/Firebase/Exceptions.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Faseeh\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "serve": "php -S 127.0.0.1:8080 -t public public/index.php",
+    "test": "phpunit"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
